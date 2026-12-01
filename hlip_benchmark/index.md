@@ -51,6 +51,10 @@ layout: null
     border-bottom: 1px solid #ddd;
   }
 
+  tr:has(.pub-brain-5-label) {
+    color: #b22222;
+  }
+
   tbody tr:last-child td {
     border-bottom: 1.5px solid #222;
   }
@@ -106,7 +110,7 @@ The [HLIP ablation blog](/hlip_ablation/) raised concerns about the reliability 
 
 | Dataset | Metric | Seed 0 | Seed 42 | Seed 40 | Δ (max − min) | Sample SD |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| **Pub-Brain-5** | **Balanced accuracy by pathology** | **63.88%** | **64.11%** | **58.26%** | **5.85%** | **3.31%** |
+| <strong class="pub-brain-5-label">Pub-Brain-5</strong> | **Balanced accuracy by pathology** | **63.88%** | **64.11%** | **58.26%** | **5.85%** | **3.31%** |
 | MR-RATE | Macro AUC across 70 findings (≥1 positive study) | 82.52% | 82.26% | 82.24% | 0.28% | 0.16% |
 | MR-RATE | Macro AUC across 38 findings (≥32 positive studies) | 83.95% | 84.36% | 84.19% | 0.41% | 0.21% |
 | CTRG-Brain-263K | Macro AUC across 45 findings (≥1 positive study) | 81.99% | 84.41% | 84.57% | 2.58% | 1.45% |
